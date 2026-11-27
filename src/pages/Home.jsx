@@ -93,17 +93,17 @@ export default function Home({ theme }) {
     <div ref={containerRef} className="flex flex-col items-center">
       
       {/* ---------------- 1. Cinematic Hero Section ---------------- */}
-      <section ref={heroRef} className="w-full h-screen flex flex-col md:flex-row justify-center items-center px-6 text-center md:text-left relative">
-        <div className="hero-content flex flex-col items-center md:items-start mt-20 md:mt-0 md:w-1/2 z-10">
-          <h1 className="text-5xl md:text-7xl lg:text-[8rem] font-bold tracking-tighter leading-[0.9] mb-8 text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500 min-h-[140px]">
+      <section ref={heroRef} className="w-full min-h-[calc(100vh-5rem)] md:h-screen flex flex-col md:flex-row justify-center items-center px-4 sm:px-6 py-12 md:py-0 text-center md:text-left relative">
+        <div className="hero-content flex flex-col items-center md:items-start mt-6 md:mt-0 md:w-1/2 z-10">
+          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-[8rem] font-bold tracking-tighter leading-[0.95] md:leading-[0.9] mb-6 md:mb-8 text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500 min-h-[100px] md:min-h-[140px]">
             <ScrambleText text="Build the" /><br />
             <ScrambleText text="Future." />
           </h1>
-          <p className="max-w-xl text-gray-400 text-lg md:text-xl font-light tracking-wide leading-relaxed mb-12">
+          <p className="max-w-xl text-gray-400 text-base sm:text-lg md:text-xl font-light tracking-wide leading-relaxed mb-8 md:mb-12">
             The premier Artificial Intelligence club at Thakur College of Engineering & Technology (TCET), pioneering research and innovation.
           </p>
           <a href="#about">
-            <MagneticButton className="group relative px-8 py-4 bg-white text-black font-semibold tracking-widest rounded-full overflow-hidden flex items-center gap-2 hover:scale-105 transition-transform duration-500 cursor-pointer">
+            <MagneticButton className="group relative px-6 sm:px-8 py-3.5 sm:py-4 bg-white text-black text-xs sm:text-sm font-semibold tracking-widest rounded-full overflow-hidden flex items-center gap-2 hover:scale-105 transition-transform duration-500 cursor-pointer">
               <span className="relative z-10 flex items-center gap-2">
                 DISCOVER SUPERAI <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
               </span>
@@ -155,43 +155,43 @@ export default function Home({ theme }) {
       </section>
 
       {/* ---------------- 3. About Us Snapshot ---------------- */}
-      <section id="about" className="reveal-section w-full min-h-[70vh] flex items-center justify-center px-6 py-24 max-w-5xl mx-auto">
+      <section id="about" className="reveal-section w-full min-h-[60vh] md:min-h-[70vh] flex items-center justify-center px-4 sm:px-6 py-16 md:py-24 max-w-5xl mx-auto">
         <Link to="/about" className="group block w-full">
-          <div className="glass-card w-full p-12 md:p-20 rounded-[3rem] bg-white/[0.02] border border-white/5 hover:bg-white/[0.05] hover:border-white/20 transition-all duration-500 relative overflow-hidden">
-            <div className="absolute top-8 right-8 w-12 h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors duration-300">
-              <ArrowRight size={20} className="group-hover:-rotate-45 transition-transform duration-300" />
+          <div className="glass-card w-full p-7 sm:p-12 md:p-20 rounded-3xl md:rounded-[3rem] bg-white/[0.02] border border-white/5 hover:bg-white/[0.05] hover:border-white/20 transition-all duration-500 relative overflow-hidden">
+            <div className="absolute top-5 right-5 sm:top-8 sm:right-8 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors duration-300">
+              <ArrowRight size={18} className="group-hover:-rotate-45 transition-transform duration-300" />
             </div>
-            <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-8">
+            <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold tracking-tight mb-5 md:mb-8 pr-12">
               What is <span className="text-gray-500 group-hover:text-cyber-blue transition-colors duration-300">SuperAI?</span>
             </h2>
-            <p className="text-gray-400 text-lg md:text-xl leading-relaxed font-light mb-6 max-w-3xl">
+            <p className="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed font-light mb-6 max-w-3xl">
               SuperAI Community - Stakeholder Connect bridges the gap between academic learning and industry-ready execution through hands-on technical exposure, peer-led learning, career development, and real-world problem solving.
             </p>
-            <div className="flex gap-4 mt-8">
-              <span className="px-4 py-2 border border-white/10 rounded-full text-xs tracking-widest text-gray-300 group-hover:border-cyber-blue/30 transition-colors">RESEARCH</span>
-              <span className="px-4 py-2 border border-white/10 rounded-full text-xs tracking-widest text-gray-300 group-hover:border-cyber-blue/30 transition-colors">LEARN</span>
-              <span className="px-4 py-2 border border-white/10 rounded-full text-xs tracking-widest text-gray-300 group-hover:border-cyber-blue/30 transition-colors">BUILD</span>
+            <div className="flex flex-wrap gap-2.5 sm:gap-4 mt-6 md:mt-8">
+              <span className="px-3.5 py-1.5 sm:px-4 sm:py-2 border border-white/10 rounded-full text-[11px] sm:text-xs tracking-widest text-gray-300 group-hover:border-cyber-blue/30 transition-colors">RESEARCH</span>
+              <span className="px-3.5 py-1.5 sm:px-4 sm:py-2 border border-white/10 rounded-full text-[11px] sm:text-xs tracking-widest text-gray-300 group-hover:border-cyber-blue/30 transition-colors">LEARN</span>
+              <span className="px-3.5 py-1.5 sm:px-4 sm:py-2 border border-white/10 rounded-full text-[11px] sm:text-xs tracking-widest text-gray-300 group-hover:border-cyber-blue/30 transition-colors">BUILD</span>
             </div>
           </div>
         </Link>
       </section>
 
       {/* ---------------- 4. Meet the Team Teaser ---------------- */}
-      <section className="reveal-section w-full px-6 pb-24 max-w-7xl mx-auto">
-        <Link to="/team" className="group block w-full relative h-[60vh] rounded-[3rem] overflow-hidden border border-white/10" aria-label="Meet the Team">
+      <section className="reveal-section w-full px-4 sm:px-6 pb-16 md:pb-24 max-w-7xl mx-auto">
+        <Link to="/team" className="group block w-full relative h-[45vh] sm:h-[55vh] md:h-[60vh] rounded-3xl md:rounded-[3rem] overflow-hidden border border-white/10" aria-label="Meet the Team">
           <div className="absolute inset-0 bg-gray-900">
             {/* Placeholder for actual committee photo */}
             <div className="w-full h-full bg-[url('/team-img.jpeg')] bg-cover bg-[50%_20%] opacity-40 group-hover:opacity-60 group-hover:scale-105 transition-all duration-700"></div>
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
           </div>
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-6">
-            <h2 className="text-5xl md:text-7xl font-bold tracking-tight text-white mb-6 drop-shadow-2xl shadow-black">
+            <h2 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-white mb-4 md:mb-6 drop-shadow-2xl shadow-black">
               Meet the <span className="text-cyber-blue">Minds</span>
             </h2>
-            <p className="text-gray-300 text-lg md:text-xl font-light drop-shadow-md max-w-2xl mb-8">
+            <p className="text-gray-300 text-base sm:text-lg md:text-xl font-light drop-shadow-md max-w-2xl mb-6 md:mb-8">
               The driving force behind SuperAI TCET.
             </p>
-            <div className="px-6 py-3 bg-white text-black font-semibold tracking-widest text-sm rounded-full flex items-center gap-2 group-hover:bg-cyber-blue transition-colors">
+            <div className="px-5 py-2.5 sm:px-6 sm:py-3 bg-white text-black font-semibold tracking-widest text-xs sm:text-sm rounded-full flex items-center gap-2 group-hover:bg-cyber-blue transition-colors">
               VIEW COMMITTEE <ArrowRight size={16} />
             </div>
           </div>

@@ -109,7 +109,7 @@ function App() {
               
               <Navbar isScrolledDown={isScrolledDown} theme={theme} setTheme={setTheme} />
               
-              <div className="relative z-10 pt-24">
+              <div className="relative z-10 pt-20 md:pt-24">
                 <ErrorBoundary>
                   <Routes>
                     <Route path="/" element={<Home theme={theme} />} />
@@ -126,7 +126,7 @@ function App() {
           {/* Replay Button for Testing */}
           <button 
             onClick={replayPreloader}
-            className="fixed bottom-6 right-6 z-50 p-4 bg-cyber-dark border border-cyber-blue text-cyber-blue rounded-full shadow-[0_0_15px_rgba(0,240,255,0.4)] hover:bg-cyber-blue hover:text-black hover:shadow-[0_0_25px_rgba(0,240,255,0.8)] transition-all duration-300 group flex items-center justify-center"
+            className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 p-3 md:p-4 bg-cyber-dark border border-cyber-blue text-cyber-blue rounded-full shadow-[0_0_15px_rgba(0,240,255,0.4)] hover:bg-cyber-blue hover:text-black hover:shadow-[0_0_25px_rgba(0,240,255,0.8)] transition-all duration-300 group flex items-center justify-center"
             title="Replay Preloader"
           >
             <RotateCcw className="w-6 h-6 group-hover:-rotate-180 transition-transform duration-500" />

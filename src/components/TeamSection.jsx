@@ -68,12 +68,12 @@ const TeamCard = ({ member, color = "cyan" }) => {
   const theme = colors[color] || colors.cyan;
   
   return (
-    <div className={`relative flex flex-col items-center p-3 pt-4 rounded-2xl transition-all duration-500 group cursor-pointer 
-      border bg-[#0B0F19] w-[145px] sm:w-[160px] md:w-[175px] lg:w-[185px] min-h-[240px] shrink-0
+    <div className={`relative flex flex-col items-center p-2.5 sm:p-3 pt-3 sm:pt-4 pb-10 md:pb-3 rounded-2xl transition-all duration-500 group cursor-pointer 
+      border bg-[#0B0F19] w-[calc(50%-6px)] sm:w-[160px] md:w-[175px] lg:w-[185px] min-h-[225px] sm:min-h-[240px] shrink-0
       ${theme.border} ${theme.glow} hover:z-50`}>
       
       {/* Inner Image Card - Pops up out of the main card on hover! */}
-      <div className={`w-full aspect-square rounded-xl border mb-3 relative overflow-hidden bg-[#131b2a] transition-all duration-500 ${theme.border} group-hover:border-transparent group-hover:-translate-y-8 group-hover:scale-105 group-hover:shadow-[0_15px_30px_rgba(0,0,0,0.6)] z-20`}>
+      <div className={`w-full aspect-square rounded-xl border mb-3 relative overflow-hidden bg-[#131b2a] transition-all duration-500 ${theme.border} md:group-hover:border-transparent md:group-hover:-translate-y-8 md:group-hover:scale-105 md:group-hover:shadow-[0_15px_30px_rgba(0,0,0,0.6)] z-20`}>
         {member.image ? (
           <img src={member.image} alt={member.name} className={`w-full h-full object-cover ${member.position || 'object-top'}`} />
         ) : (
@@ -86,13 +86,13 @@ const TeamCard = ({ member, color = "cyan" }) => {
       </div>
 
       {/* Text Content */}
-      <div className="flex flex-col items-center w-full transition-transform duration-500 group-hover:-translate-y-6">
-        <h4 className="text-white font-bold text-[13px] md:text-sm text-center leading-tight mb-1 px-1">{member.name}</h4>
+      <div className="flex flex-col items-center w-full transition-transform duration-500 md:group-hover:-translate-y-6">
+        <h4 className="text-white font-bold text-xs sm:text-[13px] md:text-sm text-center leading-tight mb-1 px-1">{member.name}</h4>
         <p className={`${theme.text} text-[10px] md:text-[11px] font-mono text-center px-1 mb-2`}>{member.role}</p>
       </div>
 
-      {/* Social Links (Revealed at the bottom when image pops up) */}
-      <div className="absolute bottom-3 opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center gap-3">
+      {/* Social Links (Always visible on mobile touchscreens, revealed on hover on desktop) */}
+      <div className="absolute bottom-2.5 md:bottom-3 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex items-center justify-center gap-3">
         {member.linkedin && member.linkedin !== '#' && (
           <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="hover:scale-110 transition-transform bg-white/10 rounded-md p-1" onClick={(e) => e.stopPropagation()}>
             <img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn" className="w-5 h-5" />

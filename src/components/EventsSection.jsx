@@ -146,21 +146,21 @@ export default function EventsSection() {
   }, [activeSem]);
 
   return (
-    <section id="events" ref={containerRef} className="w-full min-h-screen py-24 px-6 max-w-6xl mx-auto relative z-10">
-      <div className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
+    <section id="events" ref={containerRef} className="w-full min-h-screen py-16 md:py-24 px-4 sm:px-6 max-w-6xl mx-auto relative z-10">
+      <div className="text-center mb-10 md:mb-12">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-3 md:mb-4">
           Stakeholder Connect <span className="text-cyber-blue">Activity Calendar</span>
         </h2>
-        <p className="text-gray-400 text-lg font-light tracking-widest uppercase">
+        <p className="text-gray-400 text-sm sm:text-base md:text-lg font-light tracking-widest uppercase">
           {activeSem === 'odd' ? 'Odd Semester 26-27' : 'Even Semester 26-27'}
         </p>
 
         {/* Semester Selection Buttons */}
-        <div className="inline-flex items-center gap-2 p-1.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md mt-8 shadow-[0_0_25px_rgba(0,0,0,0.5)]">
+        <div className="inline-flex items-center gap-2 p-1.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md mt-6 md:mt-8 shadow-[0_0_25px_rgba(0,0,0,0.5)]">
           <button
             type="button"
             onClick={() => setActiveSem('odd')}
-            className={`px-6 py-2.5 rounded-full text-xs md:text-sm font-semibold tracking-wider transition-all duration-300 flex items-center gap-2 cursor-pointer ${
+            className={`px-5 sm:px-6 py-2.5 rounded-full text-xs md:text-sm font-semibold tracking-wider transition-all duration-300 flex items-center gap-2 cursor-pointer ${
               activeSem === 'odd'
                 ? 'bg-cyber-blue text-black shadow-[0_0_20px_rgba(0,240,255,0.4)] scale-105'
                 : 'text-gray-400 hover:text-white hover:bg-white/5'
@@ -172,7 +172,7 @@ export default function EventsSection() {
           <button
             type="button"
             onClick={() => setActiveSem('even')}
-            className={`px-6 py-2.5 rounded-full text-xs md:text-sm font-semibold tracking-wider transition-all duration-300 flex items-center gap-2 cursor-pointer ${
+            className={`px-5 sm:px-6 py-2.5 rounded-full text-xs md:text-sm font-semibold tracking-wider transition-all duration-300 flex items-center gap-2 cursor-pointer ${
               activeSem === 'even'
                 ? 'bg-cyber-blue text-black shadow-[0_0_20px_rgba(0,240,255,0.4)] scale-105'
                 : 'text-gray-400 hover:text-white hover:bg-white/5'
@@ -186,25 +186,25 @@ export default function EventsSection() {
 
       {activeSem === 'odd' ? (
         <div className="events-container relative w-full">
-          {/* Timeline Line */}
-          <div className="timeline-line absolute left-4 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-cyber-blue via-purple-500 to-transparent -translate-x-1/2 hidden md:block"></div>
+          {/* Desktop Center Timeline Line */}
+          <div className="timeline-line absolute left-4 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-cyber-blue via-purple-500 to-transparent -translate-x-1/2"></div>
 
-          <div className="flex flex-col gap-12 relative z-10">
+          <div className="flex flex-col gap-8 md:gap-12 relative z-10">
             {oddSemEvents.map((evt, idx) => {
               const isCompleted = evt.status === 'completed' || isDatePast(evt.date);
 
               return (
-                <div key={evt.id} className={`event-card flex flex-col md:flex-row items-center justify-between w-full ${idx % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
+                <div key={evt.id} className={`event-card relative flex flex-col md:flex-row items-center justify-between w-full pl-11 md:pl-0 ${idx % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
                   
-                  {/* Timeline Dot */}
-                  <div className={`hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-[#0a0015] border-2 items-center justify-center z-20 ${
+                  {/* Timeline Dot (Left rail on mobile, centered on desktop) */}
+                  <div className={`flex absolute left-4 md:left-1/2 -translate-x-1/2 w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#0a0015] border-2 items-center justify-center z-20 ${
                     isCompleted 
                       ? 'border-green-500 shadow-[0_0_15px_rgba(34,197,94,0.5)]' 
                       : evt.status === 'upcoming'
                         ? 'border-red-500 shadow-[0_0_15px_rgba(239,68,68,0.5)]'
                         : 'border-cyber-blue shadow-[0_0_15px_rgba(0,240,255,0.5)]'
                   }`}>
-                    <Calendar size={16} className={isCompleted ? "text-green-500" : "text-white"} />
+                    <Calendar size={14} className={`${isCompleted ? "text-green-500" : "text-white"} md:w-4 md:h-4`} />
                   </div>
 
                   {/* Empty Space for opposing side */}
@@ -213,7 +213,7 @@ export default function EventsSection() {
                   {/* Event Content Card */}
                   <div className="w-full md:w-[45%]">
                     <GlowCard className="bg-white/[0.03] border border-white/10 backdrop-blur-md rounded-2xl hover:border-cyber-blue/40 transition-all duration-300 group shadow-lg">
-                      <div className="p-6">
+                      <div className="p-4 sm:p-6">
                         <div className="flex justify-between items-start mb-4">
                           <div>
                             <div className="text-cyber-blue font-mono text-sm tracking-widest mb-1">{evt.date} • {evt.day}</div>
