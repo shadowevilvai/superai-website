@@ -3,21 +3,21 @@ import { Mail, MapPin, Globe } from 'lucide-react';
 
 export default function Contact({ theme }) {
   return (
-    <div className="w-full min-h-[80vh] pt-32 pb-16 px-6 max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+    <div className="w-full min-h-[80vh] pt-16 md:pt-32 pb-16 px-4 sm:px-6 max-w-7xl mx-auto grid md:grid-cols-2 gap-10 md:gap-16">
       <div className="flex flex-col justify-center">
-        <h2 className="text-5xl md:text-6xl font-bold tracking-tight mb-8">Join the Community.</h2>
+        <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6 md:mb-8">Join the Community.</h2>
         <p className="text-gray-400 text-lg font-light mb-12">
           Ready to innovate and push the boundaries of AI with us? Visit us or drop an email to get started.
         </p>
         
         <div className="space-y-6">
-          <a href="mailto:superai@tcetmumbai.in" className="flex items-center gap-4 group cursor-pointer hover:text-cyber-blue transition-colors duration-300 w-fit">
+          <a href="mailto:superaiconnect@gmail.com" className="flex items-center gap-4 group cursor-pointer hover:text-cyber-blue transition-colors duration-300 w-fit">
             <div className="p-4 rounded-full bg-white/5 group-hover:bg-cyber-blue/10 transition-colors">
               <Mail size={24} />
             </div>
             <div>
               <p className="text-sm text-gray-500 font-semibold tracking-widest uppercase mb-1">Email Us</p>
-              <p className="text-lg">superai@tcetmumbai.in</p>
+              <p className="text-lg">superaiconnect@gmail.com</p>
             </div>
           </a>
 

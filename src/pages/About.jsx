@@ -4,20 +4,20 @@ import { Target, Eye, Layers, Zap, Heart, Globe } from 'lucide-react';
 
 export default function About({ theme }) {
   return (
-    <div className="w-full min-h-screen pt-24 pb-24 px-6 max-w-7xl mx-auto">
+    <div className="w-full min-h-screen pt-14 md:pt-24 pb-16 md:pb-24 px-4 sm:px-6 max-w-7xl mx-auto">
       {/* Hero Section */}
-      <div className="text-center mb-24 mt-10">
-        <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-8">
+      <div className="text-center mb-14 md:mb-24 mt-4 md:mt-10">
+        <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-6 md:mb-8">
           About <span className="text-cyber-blue">SuperAI</span>
         </h1>
-        <p className="max-w-3xl mx-auto text-gray-400 text-lg md:text-xl font-light leading-relaxed mb-6">
+        <p className="max-w-3xl mx-auto text-gray-400 text-base sm:text-lg md:text-xl font-light leading-relaxed mb-6">
           A student-led community of the Department of Artificial Intelligence & Machine Learning at TCET. We bridge the gap between classroom learning and the rapidly evolving world of Artificial Intelligence.
         </p>
-        <div className="inline-flex gap-4 items-center justify-center text-sm md:text-base font-medium text-cyber-blue tracking-widest uppercase border border-cyber-blue/30 rounded-full px-6 py-3 bg-cyber-blue/5">
+        <div className="inline-flex flex-wrap gap-2.5 sm:gap-4 items-center justify-center text-xs sm:text-sm md:text-base font-medium text-cyber-blue tracking-widest uppercase border border-cyber-blue/30 rounded-2xl sm:rounded-full px-4 sm:px-6 py-3 bg-cyber-blue/5">
           <span>Learn Beyond Classrooms</span>
-          <span className="w-1.5 h-1.5 rounded-full bg-cyber-blue"></span>
+          <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-cyber-blue"></span>
           <span>Build Beyond Projects</span>
-          <span className="w-1.5 h-1.5 rounded-full bg-cyber-blue"></span>
+          <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-cyber-blue"></span>
           <span>Lead Beyond Expectations</span>
         </div>
       </div>
@@ -98,15 +98,15 @@ export default function About({ theme }) {
             ))}
           </div>
         </div>
-        <GlowCard className="bg-white/[0.02] border border-white/5 rounded-[3rem] p-10 h-full flex flex-col justify-center">
-           <h3 className="text-3xl font-bold text-white mb-6">Our Vision</h3>
-           <p className="text-gray-400 font-light leading-relaxed text-lg mb-8">
+        <GlowCard className="bg-white/[0.02] border border-white/5 rounded-3xl md:rounded-[3rem] p-6 sm:p-8 md:p-10 h-full flex flex-col justify-center">
+           <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4 md:mb-6">Our Vision</h3>
+           <p className="text-gray-400 font-light leading-relaxed text-base sm:text-lg mb-6 md:mb-8">
              To grow from a department-level student community into one of the most impactful AI communities, empowering students to continuously learn, build, innovate, collaborate, and lead.
            </p>
-           <h3 className="text-2xl font-bold text-white mb-6">Core Values</h3>
-           <div className="flex flex-wrap gap-3">
+           <h3 className="text-xl sm:text-2xl font-bold text-white mb-4 md:mb-6">Core Values</h3>
+           <div className="flex flex-wrap gap-2.5 sm:gap-3">
              {["Curiosity", "Collaboration", "Innovation", "Integrity", "Excellence", "Leadership"].map((val, idx) => (
-               <span key={idx} className="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-sm font-medium text-gray-300">
+               <span key={idx} className="px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full border border-white/10 bg-white/5 text-xs sm:text-sm font-medium text-gray-300">
                  {val}
                </span>
              ))}
@@ -115,9 +115,9 @@ export default function About({ theme }) {
       </div>
 
       {/* Journey Timeline */}
-      <div className="mb-32">
-        <h2 className="text-4xl font-bold text-white tracking-tight mb-12 text-center">Our Journey</h2>
-        <div className="max-w-4xl mx-auto relative border-l border-white/10 pl-8 ml-4 md:ml-auto space-y-12">
+      <div className="mb-16 md:mb-32">
+        <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-8 md:mb-12 text-center">Our Journey</h2>
+        <div className="max-w-4xl mx-auto relative border-l border-white/10 pl-6 sm:pl-8 ml-3 sm:ml-4 md:ml-auto space-y-8 md:space-y-12">
           {[
             { year: "2022 — The Beginning", desc: "SuperAI was established to create a platform for AI/ML students to learn beyond the academic curriculum and build a strong AI community." },
             { year: "Growing the Community", desc: "Expanded activities through peer learning, coding competitions, expert interactions, and technical sessions." },
@@ -125,18 +125,18 @@ export default function About({ theme }) {
             { year: "Today", desc: "Evolves as a student-led ecosystem connecting students, faculty, alumni, and industry, with a vision to create an impactful AI community." }
           ].map((item, idx) => (
             <div key={idx} className="relative">
-              <div className="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-black border-4 border-cyber-blue"></div>
-              <h3 className="text-2xl font-bold text-cyber-blue mb-3">{item.year}</h3>
-              <p className="text-gray-400 font-light text-lg">{item.desc}</p>
+              <div className="absolute -left-[35px] sm:-left-[41px] top-1 w-5 h-5 rounded-full bg-black border-4 border-cyber-blue"></div>
+              <h3 className="text-xl sm:text-2xl font-bold text-cyber-blue mb-2 md:mb-3">{item.year}</h3>
+              <p className="text-gray-400 font-light text-base sm:text-lg">{item.desc}</p>
             </div>
           ))}
         </div>
       </div>
 
       {/* Recent Highlight */}
-      <GlowCard className="bg-white/[0.02] border border-cyber-blue/30 rounded-[2rem] overflow-hidden p-0">
+      <GlowCard className="bg-white/[0.02] border border-cyber-blue/30 rounded-3xl md:rounded-[2rem] overflow-hidden p-0">
         <div className="grid md:grid-cols-2">
-           <div className="p-10 md:p-14 flex flex-col justify-center">
+           <div className="p-6 sm:p-10 md:p-14 flex flex-col justify-center">
              <div className="inline-block px-3 py-1 rounded-full bg-cyber-blue/20 text-cyber-blue text-sm font-bold uppercase tracking-wider mb-6 w-max border border-cyber-blue/30">
                Recent Highlight
              </div>

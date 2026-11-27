@@ -12,40 +12,40 @@ const teamData = {
   heads: [
     { name: "Sanchita Warkad", role: "President", linkedin: "https://www.linkedin.com/in/sanchita-warkad-59a872329?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "" },
     { name: "Mitesh Purohit", role: "Vice President", linkedin: "https://www.linkedin.com/in/miteshkumar-purohit-4ba0ab328", github: "#", image: "" },
-    { name: "Abhishek V.", role: "Secretary", linkedin: "https://www.linkedin.com/in/atabhishekx?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "" },
-    { name: "Nikita Mishra", role: "Tech Head", linkedin: "https://www.linkedin.com/in/nikita1310", github: "#", image: "/team/nikita mishra.jpeg" },
-    { name: "Nimeet", role: "Creative Lead", linkedin: "https://www.linkedin.com/in/nimeet-chouhan-5791a2337?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "" }
+    { name: "Abhishek V.", role: "Secretary Ops & Admin", linkedin: "https://www.linkedin.com/in/atabhishekx?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "" },
+    { name: "Nikita Mishra", role: "Tech Head", linkedin: "https://www.linkedin.com/in/nikita1310", github: "#", image: "/team/nikita mishra.jpeg", position: "object-[50%_10%]" },
+    { name: "Nimeet", role: "Creative Head", linkedin: "https://www.linkedin.com/in/nimeet-chouhan-5791a2337?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "" }
   ],
   juniorCore: {
     operations: {
       title: "OPERATIONS & ADMIN",
       members: [
-        { name: "Aarushi Shah", role: "Jt. Sec", linkedin: "https://www.linkedin.com/in/aarushi-shah-engg29?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/aarushi shah.jpeg" },
-        { name: "Aryan Rama", role: "Docs Associate", linkedin: "https://www.linkedin.com/in/arynram?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/aryan rama.jpeg" }
+        { name: "Aarushi Shah", role: "Jt. Sec", linkedin: "https://www.linkedin.com/in/aarushi-shah-engg29?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/aarushi shah.jpeg", position: "object-[50%_18%]" },
+        { name: "Aryan Rama", role: "Docs Associate", linkedin: "https://www.linkedin.com/in/arynram?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/aryan rama.jpeg", position: "object-[50%_15%]" }
       ]
     },
     tech: {
       title: "TECHNICAL TEAM",
       members: [
-        { name: "Guruprasad D.", role: "Tech Assoc.", linkedin: "https://www.linkedin.com/in/guruprasad-dubey-b14b66382?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/guruprasad dubey.jpeg" },
+        { name: "Guruprasad D.", role: "Tech Assoc.", linkedin: "https://www.linkedin.com/in/guruprasad-dubey-b14b66382?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/guruprasad dubey.jpeg", position: "object-[50%_10%]" },
         { name: "Saurabh Jaiswal", role: "Tech WC", linkedin: "https://www.linkedin.com/in/saurabh-jaiswal-87b218387?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/saurabh.jpeg", position: "object-[50%_35%]" },
-        { name: "Sayam Kala", role: "Tech WC", linkedin: "https://www.linkedin.com/in/sayam-kala-jain?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/sayam kala.jpeg" }
+        { name: "Sayam Kala", role: "Tech WC", linkedin: "https://www.linkedin.com/in/sayam-kala-jain?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/sayam kala.jpeg", position: "object-[50%_12%]" }
       ]
     },
     creative: {
       title: "CREATIVE & DESIGN",
       members: [
-        { name: "Nilu Yadav", role: "Creative Assoc.", linkedin: "https://www.linkedin.com/in/nilu-yadav-3939bb262?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/nilu yadav.jpeg" },
-        { name: "Vibha Varma", role: "Creative WC", linkedin: "https://www.linkedin.com/in/vibha-varma-82641041a?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "" },
-        { name: "Sarthak Katariya", role: "Creative WC", linkedin: "https://www.linkedin.com/in/sarthak-katariya-0a8910363?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/sarthak katariya.jpeg" }
+        { name: "Nilu Yadav", role: "Creative Assoc.", linkedin: "https://www.linkedin.com/in/nilu-yadav-3939bb262?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/nilu yadav.jpeg", position: "object-[50%_25%]" },
+        { name: "Vibha Varma", role: "Creative WC", linkedin: "https://www.linkedin.com/in/vibha-varma-82641041a?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/Vibha Verma.jpeg", position: "object-[50%_10%]" },
+        { name: "Sarthak Katariya", role: "Creative WC", linkedin: "https://www.linkedin.com/in/sarthak-katariya-0a8910363?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/sarthak katariya.jpeg", position: "object-[50%_12%]" }
       ]
     },
     social: {
       title: "SOCIAL WC",
       members: [
-        { name: "Riya Giri", role: "Social WC", linkedin: "https://www.linkedin.com/in/riya-giri-39b8793bb?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/riya giri.jpeg", position: "object-bottom scale-[1.5]" },
-        { name: "Kshitij Singh", role: "Social WC", linkedin: "https://www.linkedin.com/in/kshitij-singh-303025322?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/kshitij.jpeg" },
-        { name: "Samarth Singh", role: "Social WC", linkedin: "https://www.linkedin.com/in/samarth-singh-38b554321?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/samarth.jpg.jpeg" }
+        { name: "Riya Giri", role: "Social WC", linkedin: "https://www.linkedin.com/in/riya-giri-39b8793bb?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/riya giri.jpeg", position: "object-[55%_80%] scale-[1.25]" },
+        { name: "Kshitij Singh", role: "Social WC", linkedin: "https://www.linkedin.com/in/kshitij-singh-303025322?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/kshitij.jpeg", position: "object-[50%_22%]" },
+        { name: "Samarth Singh", role: "Social WC", linkedin: "https://www.linkedin.com/in/samarth-singh-38b554321?utm_source=share_via&utm_content=profile&utm_medium=member_android", github: "#", image: "/team/samarth.jpg.jpeg", position: "object-[50%_12%]" }
       ]
     }
   }
@@ -75,7 +75,10 @@ const TeamCard = ({ member, color = "cyan" }) => {
       {/* Inner Image Card - Pops up out of the main card on hover! */}
       <div className={`w-full aspect-square rounded-xl border mb-3 relative overflow-hidden bg-[#131b2a] transition-all duration-500 ${theme.border} md:group-hover:border-transparent md:group-hover:-translate-y-8 md:group-hover:scale-105 md:group-hover:shadow-[0_15px_30px_rgba(0,0,0,0.6)] z-20`}>
         {member.image ? (
-          <img src={member.image} alt={member.name} className={`w-full h-full object-cover ${member.position || 'object-top'}`} />
+          <>
+            <img src={member.image} alt={member.name} className={`w-full h-full object-cover transition-transform duration-500 ${member.position || 'object-[50%_15%]'}`} />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19]/50 via-transparent to-transparent pointer-events-none" />
+          </>
         ) : (
           <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#1a2333] to-[#0a0f18] text-gray-500">
             {/* Fallback avatar */}
@@ -86,9 +89,9 @@ const TeamCard = ({ member, color = "cyan" }) => {
       </div>
 
       {/* Text Content */}
-      <div className="flex flex-col items-center w-full transition-transform duration-500 md:group-hover:-translate-y-6">
+      <div className="flex flex-col items-center justify-center w-full min-h-[44px] transition-transform duration-500 md:group-hover:-translate-y-6">
         <h4 className="text-white font-bold text-xs sm:text-[13px] md:text-sm text-center leading-tight mb-1 px-1">{member.name}</h4>
-        <p className={`${theme.text} text-[10px] md:text-[11px] font-mono text-center px-1 mb-2`}>{member.role}</p>
+        <p className={`${theme.text} text-[10px] md:text-[11px] font-mono text-center leading-tight px-1 mb-1`}>{member.role}</p>
       </div>
 
       {/* Social Links (Always visible on mobile touchscreens, revealed on hover on desktop) */}
@@ -116,7 +119,7 @@ const SectionSubheading = ({ text }) => (
 );
 
 const JuniorCoreGroup = ({ data }) => (
-  <div className="flex flex-col items-center p-4 md:p-6 border border-dashed border-[#1a2333] rounded-3xl reveal-node bg-black/20 w-full">
+  <div className="flex flex-col items-center p-4 md:p-6 border border-dashed border-[#1a2333] rounded-3xl reveal-node bg-black/20 w-full h-full">
     <h4 className="text-gray-400 font-mono tracking-widest text-[10px] md:text-xs mb-6 uppercase text-center">{data.title}</h4>
     <div className="flex flex-row flex-wrap xl:flex-nowrap justify-center gap-3 w-full">
       {data.members.map((member, i) => (

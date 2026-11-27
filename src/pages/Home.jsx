@@ -340,23 +340,23 @@ export default function Home({ theme }) {
       </section>
 
       {/* ---------------- 6. Innovation & Projects ---------------- */}
-      <section className="reveal-section w-full py-32 px-6 bg-white/[0.01] border-y border-white/5">
+      <section className="reveal-section w-full py-16 md:py-32 px-4 sm:px-6 bg-white/[0.01] border-y border-white/5">
         <div className="max-w-7xl mx-auto">
-          <div className="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-8">
+          <div className="mb-10 md:mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8">
             <div>
-              <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-3 md:mb-4">
                 Innovation & <span className="text-gray-500">Projects</span>
               </h2>
-              <p className="text-gray-400 max-w-xl text-lg font-light">
+              <p className="text-gray-400 max-w-xl text-base sm:text-lg font-light">
                 Showcase of active technical builds and research from the community.
               </p>
             </div>
-            <Link to="/projects" className="text-sm tracking-widest text-white border-b border-white/30 pb-1 hover:border-white transition-colors">VIEW ALL PROJECTS</Link>
+            <Link to="/projects" className="text-xs sm:text-sm tracking-widest text-white border-b border-white/30 pb-1 hover:border-white transition-colors w-fit">VIEW ALL PROJECTS</Link>
           </div>
 
           <div className="card-grid grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {projectsData.slice(0, 3).map((item, index) => (
-              <div key={item.id} className="glass-card p-8 rounded-3xl bg-white/[0.02] border border-white/5 text-left group hover:bg-white/[0.05] transition-colors">
+              <div key={item.id} className="glass-card p-6 sm:p-8 rounded-3xl bg-white/[0.02] border border-white/5 text-left group hover:bg-white/[0.05] transition-colors">
                 <div className="flex flex-wrap gap-2 mb-6">
                   {item.techStack.slice(0, 3).map((tech, i) => (
                     <span key={i} className="px-3 py-1 bg-cyber-blue/10 text-cyber-blue text-xs rounded-full font-mono">{tech}</span>
@@ -376,26 +376,26 @@ export default function Home({ theme }) {
       </section>
 
       {/* ---------------- 7. Student Resources ---------------- */}
-      <section className="reveal-section w-full py-24 px-6 max-w-5xl mx-auto text-center">
-        <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">Student Resources</h2>
-        <p className="text-gray-400 text-lg font-light mb-12 max-w-2xl mx-auto">
+      <section className="reveal-section w-full py-16 md:py-24 px-4 sm:px-6 max-w-5xl mx-auto text-center">
+        <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4 md:mb-6">Student Resources</h2>
+        <p className="text-gray-400 text-base sm:text-lg font-light mb-8 md:mb-12 max-w-2xl mx-auto">
           Access our repository of workshop slides, code snippets, and algorithm study guides to accelerate your learning.
         </p>
-        <div className="card-grid flex flex-wrap justify-center gap-6">
-          <a href="#" className="glass-card flex items-center gap-4 p-4 pr-6 rounded-full bg-white/[0.02] border border-white/10 hover:bg-white/[0.05] hover:border-white/30 transition-all group">
-            <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+        <div className="card-grid flex flex-col sm:flex-row sm:flex-wrap justify-center gap-4 sm:gap-6">
+          <a href="#" className="glass-card flex items-center justify-center sm:justify-start gap-4 p-3.5 sm:p-4 sm:pr-6 rounded-full bg-white/[0.02] border border-white/10 hover:bg-white/[0.05] hover:border-white/30 transition-all group">
+            <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors shrink-0">
               <Download size={16} />
             </div>
             <span className="text-sm font-semibold tracking-wide text-gray-300 group-hover:text-white">ML Bootcamp Slides</span>
           </a>
-          <a href="#" className="glass-card flex items-center gap-4 p-4 pr-6 rounded-full bg-white/[0.02] border border-white/10 hover:bg-white/[0.05] hover:border-white/30 transition-all group">
-            <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+          <a href="#" className="glass-card flex items-center justify-center sm:justify-start gap-4 p-3.5 sm:p-4 sm:pr-6 rounded-full bg-white/[0.02] border border-white/10 hover:bg-white/[0.05] hover:border-white/30 transition-all group">
+            <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors shrink-0">
               <Download size={16} />
             </div>
             <span className="text-sm font-semibold tracking-wide text-gray-300 group-hover:text-white">Web3 Starter Kit</span>
           </a>
-          <a href="#" className="glass-card flex items-center gap-4 p-4 pr-6 rounded-full bg-white/[0.02] border border-white/10 hover:bg-white/[0.05] hover:border-white/30 transition-all group">
-            <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+          <a href="#" className="glass-card flex items-center justify-center sm:justify-start gap-4 p-3.5 sm:p-4 sm:pr-6 rounded-full bg-white/[0.02] border border-white/10 hover:bg-white/[0.05] hover:border-white/30 transition-all group">
+            <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors shrink-0">
               <ExternalLink size={16} />
             </div>
             <span className="text-sm font-semibold tracking-wide text-gray-300 group-hover:text-white">GitHub Snippets Hub</span>
@@ -404,20 +404,20 @@ export default function Home({ theme }) {
       </section>
 
       {/* ---------------- 8. Community Impact (Kshitij's Detailed Content) ---------------- */}
-      <section className="reveal-section w-full py-32 px-6 max-w-7xl mx-auto border-t border-white/5">
-        <div className="mb-20 text-center">
-          <h2 className="text-5xl md:text-6xl font-bold tracking-tight mb-6">
+      <section className="reveal-section w-full py-16 md:py-32 px-4 sm:px-6 max-w-7xl mx-auto border-t border-white/5">
+        <div className="mb-12 md:mb-20 text-center">
+          <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold tracking-tight mb-4 md:mb-6">
             From Learning to <span className="text-cyber-blue">Real-World Impact</span>
           </h2>
-          <p className="text-gray-400 max-w-3xl mx-auto text-lg leading-relaxed font-light">
+          <p className="text-gray-400 max-w-3xl mx-auto text-base sm:text-lg leading-relaxed font-light">
             SuperAI Community is building more than technical skills. It is developing a generation of students who are industry-aware, problem-solving oriented, collaborative, confident, and committed to continuous learning.
           </p>
         </div>
 
-        <div className="card-grid grid md:grid-cols-2 gap-12">
+        <div className="card-grid grid md:grid-cols-2 gap-6 md:gap-12">
           
           {/* Technical Development */}
-          <div className="glass-card p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
+          <div className="glass-card p-6 sm:p-8 md:p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
             <div className="w-14 h-14 bg-cyber-blue/10 rounded-2xl flex items-center justify-center mb-6">
               <Code className="text-cyber-blue" size={28} />
             </div>
@@ -433,7 +433,7 @@ export default function Home({ theme }) {
           </div>
 
           {/* Career & Professional */}
-          <div className="glass-card p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
+          <div className="glass-card p-6 sm:p-8 md:p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
             <div className="w-14 h-14 bg-purple-400/10 rounded-2xl flex items-center justify-center mb-6">
               <TrendingUp className="text-purple-400" size={28} />
             </div>
@@ -448,7 +448,7 @@ export default function Home({ theme }) {
           </div>
 
           {/* Problem Solving & Analytical */}
-          <div className="glass-card p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
+          <div className="glass-card p-6 sm:p-8 md:p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
             <div className="w-14 h-14 bg-green-400/10 rounded-2xl flex items-center justify-center mb-6">
               <Terminal className="text-green-400" size={28} />
             </div>
@@ -462,7 +462,7 @@ export default function Home({ theme }) {
           </div>
 
           {/* Leadership & Teamwork */}
-          <div className="glass-card p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
+          <div className="glass-card p-6 sm:p-8 md:p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors">
             <div className="w-14 h-14 bg-yellow-400/10 rounded-2xl flex items-center justify-center mb-6">
               <Users className="text-yellow-400" size={28} />
             </div>
@@ -476,7 +476,7 @@ export default function Home({ theme }) {
           </div>
 
           {/* Industry Exposure & Lifelong Learning */}
-          <div className="glass-card p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors md:col-span-2 grid md:grid-cols-2 gap-10">
+          <div className="glass-card p-6 sm:p-8 md:p-10 rounded-3xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.04] transition-colors md:col-span-2 grid md:grid-cols-2 gap-8 md:gap-10">
             <div>
               <div className="w-14 h-14 bg-red-400/10 rounded-2xl flex items-center justify-center mb-6">
                 <BookOpen className="text-red-400" size={28} />
@@ -518,8 +518,8 @@ export default function Home({ theme }) {
       </section>
 
       {/* ---------------- 9. Global Footer ---------------- */}
-      <footer className="w-full border-t border-white/5 bg-black py-20 px-6">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-16 md:gap-8">
+      <footer className="w-full border-t border-white/5 bg-black py-14 md:py-20 px-4 sm:px-6">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-10 md:gap-8">
           {/* Brand & Location */}
           <div>
             <h2 className="text-3xl font-bold tracking-tight mb-4 text-white">
@@ -532,8 +532,8 @@ export default function Home({ theme }) {
                 Kandivali East, Mumbai, Maharashtra 400101
               </p>
             </div>
-            <a href="mailto:contact@superai.tcet.edu" className="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
-              <Mail size={16} /> contact@superai.tcet.edu
+            <a href="mailto:superaiconnect@gmail.com" className="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
+              <Mail size={16} /> superaiconnect@gmail.com
             </a>
           </div>
 

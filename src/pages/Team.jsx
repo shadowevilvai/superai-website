@@ -98,7 +98,7 @@ export default function Team({ theme }) {
         </div>
 
         {/* Recruitment Call to Action */}
-        <div className="mt-32 p-12 rounded-[3rem] bg-gradient-to-br from-cyber-blue/10 to-purple-500/10 border border-white/10 text-center relative overflow-hidden">
+        <div className="mt-16 md:mt-32 p-8 sm:p-10 md:p-12 rounded-3xl md:rounded-[3rem] bg-gradient-to-br from-cyber-blue/10 to-purple-500/10 border border-white/10 text-center relative overflow-hidden">
           <div className="absolute top-0 right-0 -mt-10 -mr-10 w-40 h-40 bg-cyber-blue blur-[100px] opacity-30 rounded-full"></div>
           <div className="absolute bottom-0 left-0 -mb-10 -ml-10 w-40 h-40 bg-purple-500 blur-[100px] opacity-30 rounded-full"></div>
           
